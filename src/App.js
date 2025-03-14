@@ -1,4 +1,5 @@
 //import logo from './logo.svg';
+//import ''
 import './App.css';
 import "react-multi-carousel/lib/styles.css";
 import React,{Component ,Suspense} from 'react';
@@ -6,7 +7,6 @@ import {BrowserRouter ,Route ,Routes} from 'react-router-dom';
 import axios from 'axios';
 import Image from './images/sand-clock-vector-illustration-cartoon-2H0HN2K-removebg-preview.png'
 import { Provider } from "react-redux";
-import store from './store';
 import 'bootstrap/dist/css/bootstrap.min.css';
 
 import Navigation from './components/navigation';
@@ -34,7 +34,6 @@ import IntegrationSetting from './components/Admin/AdminSetting/IntegrationSetti
 import NotificationSetting from './components/Admin/AdminSetting/NotificationSetting';
 import SubscripationSetting from './components/Admin/AdminSetting/SubscribtionsSetting';
 import InvoiceSetting from './components/Admin/AdminSetting/InvoiceSetting';
-
 import CreateTestByJobDescription from './components/Admin/CreateTestByJobDescription';
 import TestCheck from './components/TestCheck';
 import Testemployees from './components/Test-employees';
@@ -60,7 +59,7 @@ class App extends Component {
    }
   render(){
     return (
-      <Provider store={store}>
+ 
       <BrowserRouter>
         
         <div>
@@ -103,7 +102,7 @@ class App extends Component {
         </div>
         
  </BrowserRouter>
- </Provider>
+
    
       );
   }
