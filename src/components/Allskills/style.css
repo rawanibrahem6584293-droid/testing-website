@@ -1,0 +1,38 @@
+.skills-container{
+    margin: 10px;
+}
+.viewskills{
+    padding: 20px;
+  
+   
+}
+.first-skill{
+    
+    margin-left: 10px;
+    margin-top: 10px;
+   
+    border: 2px solid blueviolet;
+    width: 400px;
+    height: 200px;
+    float: left;
+    display: inline-block;
+}
+.im1{
+    width:150px;
+    height: 150px;
+    float:left;
+    
+}
+
+.second-skill{
+    margin-left: 10px;
+    margin-top: 10px;
+    display: grid;
+    border: 2px solid blueviolet;
+    width: 400px;
+    height: 200px;
+    float: left;
+}
+.footer{
+    height: 200px;
+}

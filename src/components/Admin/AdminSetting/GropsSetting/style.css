@@ -1,0 +1,87 @@
+.admin-setting-one{
+    margin-top: 20px;
+    background-color: rgb(242, 239, 239);
+    min-height: 800px;
+    width: 24%;
+    float: left;
+    margin-left: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(46, 45, 46, 0.5);
+}
+.Test-template-two{
+    background-color: rgb(228, 224, 228);
+    min-height: 800px;
+    width: 73.5%; 
+    float: left;
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(46, 45, 46, 0.5);
+}
+.setting-option{
+    padding-left:25px;
+    margin-top: 13px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+.setting-option:hover{
+    background-color: rgb(210, 210, 222);
+    color:blue;
+  
+}
+.setting-option-hr{
+    width: 90%;
+    margin-left:20px;
+}
+.organaiz-name11{
+    margin-top: 10px;
+    border: solid 1px rgb(183, 180, 180); 
+    padding: 10px;
+border-radius: 10px;
+height: 90px;
+background-color: rgb(242, 239, 239);
+}
+.organaiz-name-div{
+    float: left;
+    margin-left: 20px;
+   
+}
+.organaiz-name-name{
+   font-size: 20px;
+   font-weight: 500;
+   line-height: 20px;
+}
+.organaiz-name-set{
+    font-size: 14px;
+    
+    }
+.create-team-setting{
+    float: right;
+    margin-right: 40px;
+    margin-top: 20px;
+    width: 130px;
+    height: 40px;
+    background-color: rgb(159, 130, 186);
+    color: aliceblue;
+    box-shadow: 5px 5px 5px rgba(46, 45, 46, 0.5);
+    border-radius: 10px;
+    border: rgb(159, 130, 186);
+
+}    
+.create-team-setting:hover{
+    transform: translateY(-3px);
+}
+.create-team-setting-icons{
+    margin-left: 10px;
+    color: aliceblue;
+}
+.Default-group{
+    margin-left: 20px;
+    margin-top: 30px;
+    background-color: rgb(242, 239, 239);
+    width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+}

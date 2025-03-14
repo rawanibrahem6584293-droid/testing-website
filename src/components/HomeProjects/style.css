@@ -1,0 +1,102 @@
+.home-projects{
+    padding: 80px 0;
+    position: relative;
+    
+    background-color: rgb(86, 73, 73);
+}
+.proj-con{
+    position: relative;
+    right: 150px;
+}
+.home-projects h2{
+    font-size: 45px;
+    font-weight: 700;
+    text-align: center;
+    color:aliceblue;
+}
+.home-projects p{
+    color:aliceblue;
+    font-size: 18px;
+    letter-spacing: 0.8px;
+    line-height: 3.5rem;
+    margin: 14px auto 36px auto;
+    text-align: center;
+    width: 60%;
+}
+.home-projects .nav-pills{
+    width: 72%;
+    margin: 0 auto;
+    border-radius: 54px;
+    background-color: rgba(255, 255, 255, 14%);
+}
+
+.home-projects .nav-pills .nav-item{
+    width:33.333%;
+}
+.home-projects .nav-pills .nav-link{
+    background-color: transparent;
+    border-radius: 0;
+    padding: 17px 0;
+    color:aliceblue;
+    width: 100%;
+    font-size: 17px;
+    letter-spacing: 0.8px;
+    font-weight: 500;
+    position: relative;
+    transition:0.3s ease-in-out ;
+    text-align: center;
+    z-index: 0;
+}
+.home-projects .nav-pills .nav-link1::before{
+    content:"";
+    
+    width: 0;
+    height: 100%;
+    background: linear-gradient(90.21deg,#Aa367c,#4A2fB0);
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transition: 0.3s ease-in-out ;
+}.home-projects .nav-pills .nav-link .active::before{
+    width:100% !important;
+}
+.home-projects .nav-pills .nav-link .active{
+    border:1px solid rgba(255,255,255,1);
+}
+.nav-link #projects-tabs-tab-first{
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 55px 0px 0px 55px;
+    background-color: rgb(86, 73, 73); 
+}
+.uuuuuuu{
+    margin-top: 50px;
+    background-color: rgb(86, 73, 73); 
+    margin-left: 50px;
+}
+
+/*#projects-tabs-tab-second{
+    border: 1px solid rgba(255,255,255,0.5);
+    border-bottom: 1px solid rgba(255,255,255,0.5);
+    color: aliceblue;   
+}
+#projects-tabs-tab-third{
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 55px 0px 0px 55px; 
+    color: aliceblue;   
+}*/
+.pan-two{
+    color: aliceblue;
+}
+.pan-three{
+    color: aliceblue;
+}
+.projects-tabs-tab-second-h3{
+    margin-top:40px ;
+    margin-bottom: 20px;
+
+}
+.projects-tabs-tab-second-h5{
+    letter-spacing: 0.8px;
+    line-height: 3.5rem;
+    width:950px;  
+}

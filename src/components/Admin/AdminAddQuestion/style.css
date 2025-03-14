@@ -1,0 +1,42 @@
+.quest-image{
+    width:45%;
+    margin-top: 10px;
+   margin-bottom: 30px;
+   opacity: 0.8 ; 
+   margin-left: 30px;
+  
+}
+
+.img{
+    box-shadow: 5px 5px 5px rgba(46, 45, 46, 0.5);
+    backdrop-filter: blur(70px);
+}
+.preview-bar p{
+    float: left;
+    margin-bottom: 10px;
+
+}
+.edit-quest{
+    float: right;
+    margin-top: 10px;
+    background-color: rgb(164, 184, 205);
+    border:1px rgb(164, 184, 205) solid; 
+    border-radius: 10px;
+    backdrop-filter: blur(70px);
+    box-shadow: 5px 5px 5px rgba(135, 129, 135, 0.5);
+}
+.edit-quest:hover{
+    transform: translateY(-3px);
+}
+.pppp{
+position: relative;
+right: 50px;
+top: 10px;
+
+font-size: larger;
+}
+.prev-hr{
+    margin-top: 10px;
+    margin-left: 90px;
+    width: 50%;
+}

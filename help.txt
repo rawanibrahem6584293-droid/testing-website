@@ -1,0 +1,63 @@
+"http://localhost:3000/" :
+this is home page when we press on the "More Information" we move to the route
+"http://localhost:3000/moreinfo": 
+this page display some Information about the site
+ in the right there is a sideBar with some Tabs 
+ when we click on the "Test" Tab we tranfer to the route :
+ "http://localhost:3000/admintest":
+ here will display all tests , test's status ,number of candidate who they 
+ invited ,  participants ,and test's owner.
+
+"http://localhost:3000/createtestbyjobdescription"
+page to input the test description and the number of questions
+
+ when we click on the "Question" Tab we transfer to the route :
+ "http://localhost:3000/adminquestion" :
+ there are three columns , the first display skills according to the field that
+ we choose from the second column then in the the same column display some tests 
+ from the field we choose , and there is "My Question " button which move us to
+ route : "http://localhost:3000/adminaddquestion" 
+  in the third column it display the preview of the test.
+also there is "Create question" button which it move us to the route :
+"http://localhost:3000/admincreatequestion" :
+here will choose the question type and it's basic details (fill data), description
+,and solution (multi choice) and when we press on "Save & Create New"it will save the 
+question . 
+there is like previous page when we route :
+"http://localhost:3000/programmingquestion" but here to create programming question
+but here you must choose programming language and the solution will write
+as a code.
+
+when we press on "skills" in sideBar we route to :
+"http://localhost:3000/peopleskill":
+it display candidates and their skills .
+
+when we press on "Sign Up" in sideBar firstly we route to :
+"http://localhost:3000/firstsignup" 
+when we press on "create account" button we route to :
+"http://localhost:3000/signup":
+it is a page to sign up and there are two buttons one to signup 
+and other to login with route "http://localhost:3000/login" .
+
+when we press on "template" in sideBar we route to :
+"http://localhost:3000/testtemplate" : page to display thw availlable templates.
+
+
+when we press on "Setting" in sideBar we route to :
+"http://localhost:3000/adminsetting"
+
+
+
+"http://localhost:3000/adminreports" :
+this route move us to the Admin Reports page which display candidate name , status,
+Start time, percente , and performance .
+
+"http://localhost:3000/testcheck":
+there is a page pefor start the test and it's contain a button to route the test page
+
+"http://localhost:3000/test":
+display multichoice question .
+
+
+"http://localhost:3000/progTest":
+display programming test .

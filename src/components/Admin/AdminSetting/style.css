@@ -1,0 +1,123 @@
+.admin-setting-one{
+    margin-top: 20px;
+    background-color: rgb(242, 239, 239);
+    min-height: 800px;
+    width: 24%;
+    float: left;
+    margin-left: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(46, 45, 46, 0.5);
+}
+.Test-template-two{
+    background-color: rgb(228, 224, 228);
+    min-height: 800px;
+    width: 73.5%; 
+    float: left;
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(46, 45, 46, 0.5);
+}
+.setting-option{
+    padding-left:25px;
+    margin-top: 13px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+.setting-option:hover{
+    background-color: rgb(210, 210, 222);
+    color:blue;
+  
+}
+.setting-option-hr{
+    width: 90%;
+    margin-left:20px;
+}
+.organaiz-description{
+border: solid 1px rgb(191, 187, 187);
+font-size: 20px;
+padding: 20px;
+border-radius: 10px;
+margin-top: 10px;
+background-color: rgb(242, 239, 239);
+height:70px;
+padding-left: 30px;
+
+}
+.organaiz-name{
+    border: solid 1px rgb(183, 180, 180); 
+    padding: 10px;
+border-radius: 10px;
+height: 90px;
+background-color: rgb(242, 239, 239);
+}
+.organaiz-name-div{
+    float: left;
+    margin-left: 20px;
+    width: 50%;
+   
+}
+.organaiz-name-name{
+   font-size: 20px;
+   font-weight: 500;
+   line-height: 20px;
+}
+.organaiz-name-set{
+font-size: 14px;
+
+}
+.organaiz-name-ebridge{
+    margin-left: 550px;
+    margin-top: 7px;
+    width: 40%;
+    height: 50px;
+    padding: 10px;
+    border:rgb(226, 223, 223) solid 1px;
+    box-shadow: 5px 5px 5px rgba(46, 45, 46, 0.5);
+    backdrop-filter: blur(70px);
+    border-radius: 10px;
+    background-color: rgb(242, 239, 239);
+    font-size: 20px;
+    font-weight: 400;
+}
+.organaiz-name-ebridge-radio{
+    width: 20px;
+    height: 20px;
+    float: left;
+    margin-right: 10px;
+    margin-top: 5px;
+}
+.defenation-name{
+    border: solid 1px rgb(183, 180, 180); 
+    padding: 10px;
+border-radius: 10px;
+height: 190px;
+background-color: rgb(242, 239, 239);
+}
+.defenation-name1{
+    border: solid 1px rgb(183, 180, 180); 
+    padding: 10px;
+border-radius: 10px;
+height: 210px;
+background-color: rgb(242, 239, 239);
+}
+.organaiz-name-set1{
+width: 450px;
+color: brown;
+}
+.organaiz-name-ebridge1{
+    margin-left: 80px;
+    margin-top: 7px;
+    width: 150px;
+    height: 50px;
+    padding: 10px;
+    border:rgb(226, 223, 223) solid 1px;
+    box-shadow: 5px 0px 5px rgba(46, 45, 46, 0.5);
+    backdrop-filter: blur(70px);
+    border-radius: 10px;
+    background-color: rgb(242, 239, 239);
+    font-size: 20px;
+    font-weight: 400;
+}

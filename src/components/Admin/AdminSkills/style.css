@@ -1,0 +1,319 @@
+.ps-one{
+
+    border:rgb(230, 226, 226) 0.01px solid;
+    width: 30%;
+    min-height: 800px;
+    float: left;
+    margin-left: 10px;
+    overflow-y: none;
+    overflow-x: scroll;
+    box-shadow: 5px 5px 5px rgba(116, 108, 116, 0.5);
+   
+
+   
+}
+.ps-two{
+ 
+    border:rgb(230, 226, 226) 0.01px solid;
+
+    min-height: 800px;
+    width: 67%;
+    float: left;
+    margin-left: 10px;
+    backdrop-filter: blur(70px);
+   
+    box-shadow: 5px 5px 5px 5px rgba(211, 204, 211, 0.5);
+
+}
+.skill-h4{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.skill-circle{
+    padding-top: 10px;
+    border-bottom:rgb(237, 234, 234) 0.01px solid;
+    background-color: white;
+}
+.ps-one-p{
+    float: left;
+    margin-left: 20px;
+}
+.circle-one{
+    float: left;
+    display: flex;
+    margin-left: 25px;
+}
+.blue{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    
+    background-color: rgb(31, 182, 199);
+    float: left;
+    position: relative;
+    top: 4px;
+}
+.blue-p{
+    margin-left: 5px;
+}
+.circle-two{
+    
+    display: flex;
+    margin-left: 20px;
+}
+.red{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-left: 15px;
+    background-color: rgb(173, 176, 176);
+    float: left;
+    position: relative;
+    top: 4px;   
+}
+.circle-three{
+    margin-left: 20px;
+    display: flex;
+}
+.green{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-left: 20px;
+    background-color: rgb(178, 217, 221);
+    float: left; 
+    position: relative;
+    top: 4px; 
+}
+.skill-search{
+    background-color: rgb(244, 239, 237);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 0.1px solid rgb(237, 234, 234);
+    font-size: 20px;
+    padding-left: 10px;
+    width: 100%;
+}
+.skill-search-input{
+    height: 47px;
+    width: 95%;
+    padding-left: 10px;
+    border-radius: 10px;
+    border:  0.1px solid rgb(218, 215, 215);
+
+
+}
+.skill-score{
+    border-bottom: solid 0.1px rgb(237, 234, 234);
+    min-height: 50px;
+}
+.skill-score-check{
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    width: 30px;
+    height: 20px;
+}
+.skill-score-title{
+    position: relative;
+    left: 15px;
+    font-weight: 600;
+}
+.skill-score p{
+float: left;
+margin-left: 5px;
+margin-top: 7px;
+font-size: 17px;
+
+
+}
+.skill-icon{
+
+    margin-left: 35%;
+    top: 10px;
+    width: 30px;
+    height: 30px;
+    float: left;
+}
+.skill-score-p{
+    position: relative;
+    left: 10%;
+    top: 4px;
+}
+.ccc{
+    display:inline-block ;
+}
+.score-1 p{
+    float: left;
+    margin-left: 7px;
+    margin-top: 7px;
+    font-size: 17px; 
+    width: 50px;
+}
+.score-num{
+    position: relative;
+    left: 50%;
+}
+.rektangles{
+    width: 130px;
+    height: 10px;
+    
+    position: relative;
+   bottom: 30px;
+    left:260px ;
+}
+.re-one{
+    width: 60px;
+    height: 10px; 
+    background-color: rgb(31, 182, 199); 
+    float: left;
+}
+.re-two{
+    width: 30px;
+    height: 10px; 
+    background-color:  rgb(173, 176, 176);
+    float: left;  
+}
+.re-three{
+    width: 40px;
+    height: 10px;
+    background-color: rgb(178, 217, 221);
+    float: left;
+
+}
+
+.re-one1{
+    width: 50px;
+    height: 10px; 
+    background-color: rgb(31, 182, 199); 
+    float: left; 
+}
+.re-two1{
+    width: 50px;
+    height: 10px; 
+    background-color: rgb(173, 176, 176) ;
+    
+    float: left;   
+}
+.re-three1{
+    width: 70px;
+    height: 10px; 
+    background-color: rgb(178, 217, 221) ;
+    float: left;  
+}
+
+.cadndidate-search{
+    background-color: rgb(244, 239, 237);
+    padding: 10px;
+
+    border-bottom: 1px solid rgb(230, 226, 226);
+    font-size: 20px;
+}
+.candi-search{
+    margin-left: 6px;
+    padding-left: 10px;
+   width: 30%;
+   height: 45px;
+   border-radius: 10px;
+   backdrop-filter: blur(70px);
+   border:  0.1px solid rgb(218, 215, 215);
+}
+.classed-name{
+    padding-top: 20px;
+    width: 100%;
+    display: inline-block;
+    border-bottom: 0.5px rgb(196, 176, 176) dashed;
+ 
+}
+.candi{
+    float: left;
+ 
+    width:25% ;
+    border: solid 1px rgb(207, 203, 203);
+    padding: 5px;
+}
+.top-sk,.lang{
+    float: left;
+    width:25% ;
+    border: solid 1px rgb(207, 203, 203);
+    padding: 5px;
+}
+.potential{
+    float: left;
+    width:25% ;
+    border: solid 1px rgb(207, 203, 203);
+    padding: 5px;
+}
+.persons-skills{
+   
+
+}
+.persone-one{
+    border-bottom: 0.3px solid rgb(230, 226, 226);
+    height: 75px;
+    width:100%;
+    display: inline-block;
+    
+}
+.persone-one-mail{
+    display: inline-block;
+    float: left;
+    width: 25%;
+  
+    
+}
+.person-one-icon{
+    width: 50px;
+    height: 50px;
+    float: left;
+   
+}
+.person-name-mail{
+    
+   
+}
+.person-mail{
+    position: relative;
+    bottom: 20px;
+}
+.top-skills{
+    float: left;
+    width: 25%;
+   
+   
+}
+.top-skills p{
+    float: left;
+    border: 0.5px solid rgb(196, 176, 176);
+    border-radius: 10%;
+    padding: 5px;
+    margin-left: 5px;
+    background-color: rgb(244, 239, 237);
+}
+.potential-skills{
+    float: left;
+    width: 25%;
+}
+.potential-skills p{
+    float: left;
+    border: 0.5px solid rgb(196, 176, 176);
+    border-radius: 10%;
+    margin-left: 5px;
+    padding: 5px;
+    background-color: rgb(244, 239, 237);
+}
+.lagging-skills{
+    float: left;
+    
+    width: 25%;
+}
+.lagging-skills p{
+    float: left;
+    border: 0.5px solid rgb(196, 176, 176);
+    border-radius: 10%;
+    margin-left: 5px;
+    padding: 5px;
+    background-color: rgb(244, 239, 237);  
+}

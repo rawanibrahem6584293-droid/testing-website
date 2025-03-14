@@ -1,0 +1,210 @@
+.Admin-test-section{
+    margin-top: 0px;
+    background-color: rgb(244, 239, 244);
+    min-height: 800px;
+
+
+}
+.test-h4{
+    padding-top: 20px;
+    margin-left: 700px;
+    float: left;
+
+}
+.test-butn{
+    float: right;
+    position: relative;
+    top: 20px;
+    right: 20px;
+    width: 150px;
+    height: 40px;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: rgb(125, 95, 152);
+    border-radius:10px;
+    backdrop-filter: blur(70px);
+    box-shadow: 5px 5px 5px rgba(116, 108, 116, 0.5);
+    border: 0.1px solid rgb(125, 95, 152);
+}
+.test-butn:hover{
+transform: translatey(-5px);
+}
+.test-butn-icon{
+    color: aliceblue;
+    margin-right: 5px;
+}
+.at-one{
+padding-top: 40px;
+margin-left: 0px;
+width: 100%;
+display: inline-block;
+}
+.ongoing,.Assessed{
+    margin-left: 60px;
+    width: 27%;
+    height: 90px;
+    background-color: aliceblue;
+    border: rgb(232, 222, 222);
+    border-radius: 5%;
+    
+    box-shadow: 5px 5px 5px rgba(183, 171, 183, 0.5);
+    float: left;
+}
+.Assessed{
+   
+}
+.ongoing-icon-div{
+    
+    float: left;
+    width: 70px;
+    height: 60px;
+    background-color: rgb(175, 218, 213);
+    border-radius: 10%;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+    
+}
+.ongo-icon{
+    width: 50px;
+    height: 50px;
+    color: rgb(92, 112, 215);
+    padding-left: 15px;
+
+}
+.ongoing-div{
+   padding-top: 10px;
+}
+.assessed-icon-div,.candi-icon-div{
+        
+    float: left;
+    width: 70px;
+    height: 60px;
+    background-color: rgb(219, 219, 176);
+    border-radius: 10%;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.Assessed-icon,.candi-icon{
+    width: 50px;
+    height: 50px;  
+    padding-left: 15px;
+    color: rgb(94, 94, 12);
+}
+.Assessed-icon{
+    color:rgb(19, 149, 62);
+}
+.assessed-icon-div{
+    background-color: rgb(158, 228, 180);
+}
+.at-two{
+margin-top: 40px;
+padding-top: 5px;
+margin-left: 60px;
+width: 89%;
+display: inline-block;
+border: solid 0.1px rgb(230, 226, 226);
+border-radius: 10px;
+background-color: rgb(255, 255, 255);
+}
+
+.test-row-one{
+
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(214, 208, 208);
+}
+.test-row-one p{
+    float: left;
+    font-size: 15px;
+    color: rgb(61, 61, 53);
+    margin-left: 20px;
+    margin-right: 7px;
+    margin-top: 4px;
+}
+.test-row-one select{
+    height: 40px;
+    border: 1px solid rgb(214, 208, 208);
+    border-radius: 5px;
+    padding: 10px;
+    margin-right: 10px;
+}
+.test-search-text{
+    float: right;
+    font-size: 20px;
+    margin-right: 20px;
+    padding-left: 10px;
+    border-radius: 15px;
+    border: 1px solid rgb(214, 208, 208);
+}
+.test-row-two{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(214, 208, 208);
+    height: 60px;
+    width: 100%;
+}
+.test-row-two .p1{
+    float: left;
+    width: 16%;
+    margin-left: 20px;
+
+}
+.test-row-two .p2{
+    float: left;
+    width: 18%;
+
+}
+.test-row-two .p3{
+    float: left;
+    width:13%;
+ 
+}
+.test-row-two .p4{
+float: left;
+width: 20%;
+
+}
+.test-row-two .p5{
+    float: left;
+    width: 13%;
+ 
+}
+.test-row-two .p6{
+    float: left;
+    width: 16%;
+ 
+}
+.test-row-two .p5-1{
+    color: red;
+    float: left;
+    width: 13%;
+
+}
+.test-row-three{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(214, 208, 208);
+    height: 60px;
+    width: 100%;
+}
+.test-row-three p{
+    margin-left: 20px;
+    margin-top: 10px;
+    letter-spacing: 0.8px;
+    float: left;
+}
+.test-pages{
+    float: right;
+    margin-right: 20px;
+   
+    border-radius: 5px;
+}
+.test-pages select{
+    padding: 5px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border: 1px solid rgb(214, 208, 208);
+    border-radius: 5px;
+}

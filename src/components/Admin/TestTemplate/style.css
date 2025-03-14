@@ -1,0 +1,192 @@
+.Test-template{
+    background-color: rgb(237, 232, 237);
+    min-height:1000px;
+}
+.Test-template-one{
+    margin-top: 20px;
+    background-color: rgb(242, 239, 239);
+    min-height: 800px;
+    width: 24%;
+    float: left;
+    margin-left: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(46, 45, 46, 0.5);
+}
+.Test-template-two{
+    background-color: rgb(222, 212, 222);
+    min-height: 800px;
+    width: 73.5%; 
+    float: left;
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(46, 45, 46, 0.5);
+}
+.Test-template-test{
+    border-bottom: 1px solid rgb(226, 220, 220);
+    background-color: rgb(240, 234, 240);
+}
+.Test-template-test-h3{
+    margin-left: 20px;
+    padding-top: 10px;
+    font-family: cursive;
+}
+.Test-template-test-p{
+    margin-left: 20px;
+    font-size: 20px;
+    letter-spacing: 0.5;
+}
+.template-search{
+    margin-left: 20px;
+    margin-top: 20px;
+    background-color: rgb(233, 227, 227);
+    width:90%;
+    box-shadow: 3px 3px 3px rgba(165, 160, 165, 0.5);
+}
+.template-search-icon{
+    margin-left: 20px;
+    margin-right: 10px;
+}
+.template-search-input{
+    border: 1px solid rgb(233, 227, 227);
+    background-color: rgb(233, 227, 227);
+    height: 40px;
+}
+.template-option{
+    padding-left:25px;
+    margin-top: 13px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.template-option:hover{
+    background-color: rgb(210, 210, 222);
+    color:blue;
+  
+}
+.Test-template-two-container{
+    margin-top: 20px;
+    margin-left: 15px;
+    width: 97%;
+    border: 1px solid rgb(198, 198, 203);
+    height: 310px;
+    border-left: 15px blue solid;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    box-shadow: 3px 3px 3px rgba(165, 160, 165, 0.5);
+
+}
+.Test-template-two-container-1{
+    margin-top: 20px;
+    margin-left: 15px;
+    width: 97%;
+    border: 1px solid rgb(198, 198, 203);
+    height: 310px;
+    border-left: 15px rgb(98, 165, 98) solid;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    box-shadow: 3px 3px 3px rgba(165, 160, 165, 0.5);
+}
+.test-template-two-div{
+    border-bottom: 1px solid rgb(207, 198, 198);
+    height: 60px;
+   
+}
+.test-template-two-div-p{
+    margin-left: 20px;
+    margin-top: 20px;
+    float: left;
+    font-size: 20px;
+    font-weight: 600;
+    width:50% ;
+  
+  
+}
+.test-template-two-div-icons{
+    width: 40%;
+    float: right;
+}
+.test-template-two-div-icon{
+    margin-top:20px;
+    float: left;
+    margin-right: 10px;
+    color: green;
+    width: 20px;
+    height: 20px;
+}
+.test-template-two-div-icon-1{
+    margin-top:20px;
+    float: left;
+    margin-right: 10px;
+    margin-left: 20px;
+    color: rgb(192, 143, 52);
+    width: 23px;
+    height: 23px;
+}
+.test-template-two-div-p1{
+    margin-top: 20px;
+    float: left;
+    font-size: 15px;
+}
+.test-template-two-div-assessing{
+    margin-left: 20px;
+    float: left;
+    font-size: 20px;
+    color: rgb(76, 76, 215);
+    font-weight: 500;
+    margin-right: 500px;
+}
+.test-template-two-div-assessing-icon,.test-template-two-div-question-icon{
+    margin-left: 10px;
+}
+.test-template-two-div-question{
+    font-size: 20px;
+    color: rgb(76, 76, 215);
+    font-weight: 500;
+}
+.test-template-two-div-question-icon{
+    margin-left: 10px;
+    width: 25px;
+    height: 25px;
+}
+.test-template-two-div-fundemental-hands{
+    float: left;
+    width: 650px;
+}
+.test-template-two-div-fundemental{
+    margin-left: 20px;
+    float: left;
+    width: 107px;
+    border: 1px solid rgb(178, 174, 174);
+    border-radius: 10px;
+    padding: 10px;
+}
+.test-template-two-div-multi{
+width: 150px;
+border: 1px solid rgb(178, 174, 174);
+border-radius: 10px;
+padding: 10px;
+float: left;
+
+}
+.test-template-two-div-skill{
+    margin-left: 20px;
+    color: rgb(76, 76, 215);
+    font-weight: 500;
+    font-size: 20px;
+}
+.test-template-two-div-skill-icon{
+    
+}
+.test-template-two-app{
+    margin-left: 20px;
+    
+    width: 170px;
+    border: 1px solid rgb(178, 174, 174);
+    border-radius: 10px;
+    padding: 10px;
+}

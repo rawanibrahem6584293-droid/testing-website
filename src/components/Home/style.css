@@ -1,0 +1,184 @@
+.home-section{
+
+}
+/*
+ background-color: rgb(57, 55, 55);
+    width: 100%;
+     background-image: url('D:\react_folder\shop-app\public\images\83a94bb7d6740a4e336e676518d1ccda.jpg');
+   
+   
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0.9;
+     */
+.banner{
+    
+    background-image: url('D:\react_folder\shop-app\src\images\83a94bb7d6740a4e336e676518d1ccda.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 0px;
+    margin-left: 0px;
+    padding: 160px 0px 100px 0px;
+    
+
+   
+}
+.align-item-center{
+    display: flex;
+    justify-content: space-around; 
+}
+.banner .tagLine{
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    padding: 8px 10px;
+    background: linear-gradient(to bottom right,rgba(193, 18, 123, 0.5) ,rgba(44, 17, 164, 0.5) );
+    border: 1px solid rgba(26, 25, 25, 0.5);
+    border-radius: 15%;
+  
+    box-shadow: 5px 5px 5px rgba(93, 30, 93, 0.5);
+    font-size: 20px;
+    margin-bottom: 16px;
+    display: inline-block;
+    color: aliceblue;
+ 
+}
+.banner h1{
+    font-size: 55px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    line-height: 1;
+    margin-bottom: 20px;
+    display: block;
+   color: aliceblue;
+   
+}
+.banner p{
+    
+    font-size: 18px;
+    letter-spacing: 0.8px;
+    display: flex;
+    line-height: 1.5rem;
+    width: 96%;
+    color: aliceblue;
+}
+.banner button{
+    color: #fff;
+    background-color: rgb(4, 23, 47);
+    border:rgb(2, 21, 44) 1px;
+    border-radius: 15%;
+   
+    box-shadow: 5px 5px 5px rgba(40, 6, 40, 0.5);
+    height: 50px;
+    font-weight: 700;
+    font-size: 20px;
+    margin-top: 60px;
+    letter-spacing: 0.8px;
+    display: flex;
+    align-items: center;
+}
+.banner button svg{
+    font-size: 25px;
+    margin-left: 10px;
+    transition:0.3s case-in-out ;
+    line-height: 1;
+}
+.banner button:hover svg{
+    margin-left: 25px;
+}
+/* animation: updown 3s linear infinite;
+  backdrop-filter: blur(70px);
+*/
+.banner img{
+   opacity: 0.8;
+    width:600px;
+    height: 500px;
+    
+  
+animation: updown 3s linear infinite;
+   
+}
+@keyframes updown{
+    0%{
+        transform: translateY(-20px);
+    }
+    50%{
+        transform: translateY(20px);
+    }
+    100%{
+        transform: translateY(-20px);
+    }
+}
+.wrap{
+   
+    border-right: 0.08rem solid rgb(184, 182, 182);
+    padding: 5px;
+}
+.social-icons{
+ 
+}
+.social-icons-img{
+    width:700px;
+    height:500px;
+    padding: 20px;
+    margin-bottom: 100px;
+    margin-right: 20px;
+    margin-top:20px ;
+    border:#f9a4e5 2px ;
+   
+    box-shadow: 5px 5px 5px #8a758a;
+    float: left;
+}
+/*backdrop-filter: blur(70px);*/
+.con-one{
+    padding: 20px;
+    padding-top: 60px;
+    
+}
+.con-img{
+    width:50px;
+    height: 50px;
+    float: left;
+}
+.con-title{
+    position: relative;
+    bottom: 10px; 
+    left:5px; 
+    
+  
+}
+.con-body{
+    position: relative;
+    left: 20px;
+    bottom: 20px;
+ 
+}
+.qual-img{
+
+    float:left;
+    width:70px;
+    height: 100px;
+    position: relative;
+    bottom: 20px;
+}
+.indi-img{
+    float:left;
+    width:70px;
+    height: 100px;
+    position: relative;
+    bottom: 20px;  
+}
+.qual-title{
+    position: relative;
+    bottom: 25px; 
+   
+    
+}
+.qual-body{
+    position: relative;
+    left: 10px;
+    bottom: 30px; 
+    
+    
+}

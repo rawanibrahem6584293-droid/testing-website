@@ -1,0 +1,121 @@
+.admin-setting-one{
+    margin-top: 20px;
+    background-color: rgb(242, 239, 239);
+    min-height: 800px;
+    width: 24%;
+    float: left;
+    margin-left: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(46, 45, 46, 0.5);
+}
+.Test-template-two{
+    background-color: rgb(228, 224, 228);
+    min-height: 800px;
+    width: 73.5%; 
+    float: left;
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(46, 45, 46, 0.5);
+}
+.setting-option{
+    padding-left:25px;
+    margin-top: 13px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+.setting-option:hover{
+    background-color: rgb(210, 210, 222);
+    color:blue;
+  
+}
+.setting-option-hr{
+    width: 90%;
+    margin-left:20px;
+}
+.organaiz-name-1{
+    border: solid 1px rgb(183, 180, 180); 
+    padding: 10px;
+border-radius: 10px;
+height: 90px;
+background-color: rgb(242, 239, 239);
+margin-top: 30px;
+margin-left: 20px;
+width: 90%;
+}
+.organaiz-name-div{
+    float: left;
+    margin-left: 20px;
+    width: 40%;
+    height:20px ;
+   
+}
+.organaiz-name-name{
+   font-size: 20px;
+   font-weight: 500;
+   line-height: 20px;
+}
+.organaiz-name-set{
+font-size: 14px;
+
+
+}
+.organaiz-name-ebridge{
+    
+    margin-top: 7px;
+    width: 35%;
+    height: 50px;
+    padding: 10px;
+    border:rgb(226, 223, 223) solid 1px;
+    box-shadow: 5px 5px 5px rgba(46, 45, 46, 0.5);
+    backdrop-filter: blur(70px);
+    border-radius: 10px;
+    background-color: rgb(242, 239, 239);
+    font-size: 20px;
+    font-weight: 400;
+}
+.organaiz-name-ebridge-input{
+    border: none;
+    background-color: rgb(242, 239, 239);
+   
+    font-size: 20px;
+
+}
+.organaiz-name1{
+border: solid 1px rgb(183, 180, 180); 
+padding: 10px;
+border-radius: 10px;
+height: 90px;
+background-color: rgb(242, 239, 239);
+margin-left: 20px;
+width: 90%;
+}
+.organaiz-name-name1{
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-top: 10px;
+   
+}
+.organaiz-name-ebridge11{
+
+    margin-top: 7px;
+    width: 35%;
+    height: 50px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(242, 239, 239);
+    font-size: 20px;
+    font-weight: 400;
+    float: right;
+}
+.organaiz-name-name1 input{
+    border-radius: 10px;
+    padding: 5px;
+}
+.organaiz-name-ebridge-icon{
+    width: 30px;
+    height: 30px;
+}

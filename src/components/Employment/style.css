@@ -1,0 +1,113 @@
+.features-section{
+    height: 1400px;
+}
+.features-section-1{
+    position: relative;
+   
+    background-image: url('D:\react_folder\shop-app\public\images\1137443-4.jpg');
+    opacity: 0.8;
+   background-size: cover;
+   background-repeat: no-repeat;
+  
+   height: 500px;
+   
+}
+.h1{
+    position: absolute;
+    top:70px;
+    left:500px;
+    font-size: 50px;
+    font-weight: bolder;
+    color:rgb(242, 244, 246);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.features-title{
+    position: absolute;
+    top:150px; 
+    left:340px;
+    font-size: 30px;
+    width:700px;
+    text-align: center;
+    color:rgb(248, 251, 253);
+    font-weight: bold;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.features-section-2{
+    position: relative;
+    bottom: 80px;
+    width:100%;
+    margin-left: 50px;
+  
+}
+
+.features-first{
+    margin-left: 10px;
+    margin-top: 10px;
+    border: 2px solid rgba(172, 174, 113, 0.878);
+    border-radius: 20px;
+    width: 300px;
+    height: 340px;
+    float: left;
+    display: inline-block; 
+    background-color: rgba(172, 174, 113, 0.878);
+}
+.features-second{
+    margin-left: 10px;
+    margin-top: 10px;
+ 
+    border: 2px solid rgba(15, 35, 9, 0.878);
+    border-radius: 20px;
+    width: 300px;
+    height: 340px;
+    float: left;
+    display: inline-block; 
+    background-color: rgba(15, 35, 9, 0.878);
+}
+.features-image{
+    width:120px;
+    height: 120px;
+    background-color: aliceblue;
+    border-radius: 50%;
+    margin-left: 75px;
+    margin-top: 20px;
+}
+.features-second-h3{
+    margin-left: 100px;
+    color: rgb(2, 21, 37);
+}
+.features-second-p{
+    margin-left: 20px;
+    margin-right: 10px;
+    color: aliceblue;
+}
+
+@media screen and (max-width:1102px){
+    .h1{
+        left:200px;
+    }
+    .features-title{
+        left: 150px;
+    }
+}
+@media screen and (max-width:846px){
+    .h1{
+        left:100px;
+    }
+    .features-title{
+        left: 70px;
+        width: auto;
+    }
+}
+@media screen and (max-width:767px){
+    .h1{
+        left:20px;
+        width: 300px;
+        font-size: 25px;
+    }
+    .features-title{
+        left: 10px;
+        width:300px;
+        font-size: 15px;
+        height: auto;
+    }
+}

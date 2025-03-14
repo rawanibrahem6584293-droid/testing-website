@@ -1,0 +1,193 @@
+html{
+    scroll-behavior: smooth;
+}
+.check-test-section{
+    background-color: rgb(244, 240, 244);
+    min-height:1000px;
+}
+.check-test-sec-one{
+    width: 20%;
+    margin-left: 10px;
+    border: 1px solid rgb(208, 202, 202);
+    height: 800px;
+    float: left;
+    box-shadow: 5px 5px 5px 5px rgba(152, 136, 152, 0.5);
+}
+.check-test-sec-two{
+   
+    width: 45%;
+    margin-left: 10px;
+    border: solid 1px rgb(208, 202, 202);
+    height: 800px;
+    float: left;
+    display: inline-block;
+    backdrop-filter: blur(70px);
+    box-shadow: 5px 5px 5px 5px rgba(152, 136, 152, 0.5);
+    overflow-x:hidden;
+    overflow-y: scroll;
+}
+.check-test-sec-three{
+   
+    width: 30%;
+    margin-left: 10px;
+    border: 1px solid rgb(208, 202, 202);
+    height: 800px;
+    float: left;
+    display: inline-block;
+    backdrop-filter: blur(70px);
+    box-shadow: 5px 5px 5px 5px rgba(152, 136, 152, 0.5);
+    overflow-x:hidden;
+    overflow-y: scroll;
+}
+.check-test-section-name{
+    font-size: 30px;
+    font-family: cursive;
+    padding-top: 20px;
+    margin-left: 20px;
+}
+.check-test-time{
+    float: left;
+    margin-right: 20px;
+}
+.check-test-section-time{
+    margin-left: 20px;
+    font-size: 20px;
+    margin-left: 20px;
+}
+.check-test-section-time-icon{
+    width:20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.befor-begain{
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+.begain-div{
+    margin-bottom: 20px;
+}
+.begain-icon{
+    float: left;
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    color: green;
+    margin-left: 20px;
+}
+.befor-start{
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 20px;
+}
+.befor-start-hr{
+    width: 80%;
+}
+.befor-start-div{
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+.befor-start-icon{
+    float: left;
+    color: green;
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    margin-top: 5px;
+}
+.befor-start-icon-1{
+    float: left; 
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    margin-top: 5px;
+}
+.befor-start-p{
+    font-size: 20px;
+}
+.alertt{
+    background-color: rgb(227, 220, 227); 
+    padding-left: 20px;
+    padding-top: 10px;
+  
+}
+.alertt-icon{
+    width: 30px;
+    height: 30px;
+    float: left;
+    margin-right: 10px;
+    margin-top: 15px;
+}
+.alertt-p{
+    color: red;
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+.expect{
+    border: 1px solid rgb(218, 215, 215);
+}
+.expect-p{
+    margin-left: 20px;
+    font-size: 20px;
+}
+.expect-p1{
+    margin-left: 20px;
+    font-size: 20px;
+    width: 140px;
+    padding: 5px;
+    background-color: rgb(227, 220, 227); 
+}
+.chhhhhhhhh{
+    margin-top: 10px;
+}
+.checcccck{
+    width: 20px;
+    height: 20px;
+    margin-left: 20px;
+    margin-top: 7px;
+    margin-right: 15px;
+    float: left;
+}
+.checccc-p{
+font-size: 20px;
+}
+.tessssst{
+    background-color: rgb(127, 127, 203);
+    width: 120px;
+    height: 40px;
+    box-shadow: 5px 5px 5px rgba(46, 45, 46, 0.5);
+    border:rgb(127, 127, 203) ;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.tessssst:hover{
+    transform: translateY(-3px);
+}
+.step-p{
+    margin-top: 10px;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.step-div{
+    margin-left: 20px;
+}
+.befor-start-p1{
+    font-size: 15px;
+    margin-left: 20px;
+}
+.helpp-need{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.help-gray{
+    font-size: 15px;
+    margin-left: 20px;
+}
+.help-blue{
+    font-size: 15px;
+    color: blue;
+    margin-left: 20px;
+}

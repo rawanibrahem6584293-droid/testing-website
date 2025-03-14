@@ -1,0 +1,13 @@
+.clock-wrapper{
+    width:100%;
+    background: gray;
+    text-align: center;
+    padding:15px 10px;
+    color:rgb(255, 255, 255);
+}
+.clock-container{
+    font-size: 35px;
+    font-family: Orbitron;
+    letter-spacing: 7px;
+    color:rgb(255, 255, 255);
+}

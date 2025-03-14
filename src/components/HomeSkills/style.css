@@ -1,0 +1,36 @@
+/*.carousel-container{
+    width: 100%;
+}
+[dir='rtl'].carousel-container{
+    direction:ltr
+}
+*/
+.home-skills{
+    padding: 0 0 50px 0;
+    position: relative;
+  
+    background-color: rgb(86, 73, 73);
+}
+.skill-bx{
+    background: #babb7f;
+    position: relative;
+    text-align: center;
+    padding: 10px 54px;
+    margin-top: -60px;
+}
+.home-skills h5{
+ font-size: 45px;
+ font-weight: 700;
+ color: aliceblue;
+}
+.skill-slider{
+    width: 80%;
+    margin: 0 auto;
+    position: relative;
+}
+.skill-slider .item-slides img{
+    width: 50%;
+    height: 500px;
+    margin: 0 auto 15px auto;
+    padding: 10px;
+}

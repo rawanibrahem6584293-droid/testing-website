@@ -1,0 +1,253 @@
+.info-header{
+text-align: center;
+}
+.info-header-title{
+    margin-left: 400px;
+    margin-top:35px ;
+    text-align: center;
+    font-size:35px;
+    width: 500px;
+    color: rgb(9, 72, 42);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.info-one{
+   
+    right: 0px;
+    margin-top: 50px;
+    margin-left: 20px;
+
+}
+.info-one-one{
+    background-color: rgb(253, 151, 27);
+    width:200px;
+    height: 200px;
+    float: left;
+}
+.info-one-one-num{
+    color: white;
+    font-size: 70px;
+    margin-top: 50px;
+    text-align: center;
+}
+.info-one-two{
+    
+    width:1200px;
+    height: 200px;
+}
+.info-one-two-title{
+    width:500px;
+    height: 500px;
+    float: left;
+    margin-left: 30px;
+}
+.info-p-1{
+    
+    color:rgb(253, 151, 27);
+    font-size: x-large;
+}
+.info-p-2{
+    width:500px;
+    height: 500px;
+    float: left;
+}
+.info-one-two-img{
+    margin-left: 30px;
+    width:400px;
+    float: right;
+
+}
+.info-img1{
+    width: 250px;
+    height: 200px;
+    float: right;
+}
+.info-two{
+    position: absolute;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+.info-two-one{
+    width:1000px;
+    height: 200px; 
+    float: left;
+  
+}
+.info-two-one-img{
+    margin-left: 30px;
+    width:300px;
+    float: left;
+}
+.info-img2{
+    width: 250px;
+    height: 200px;
+    float: left;  
+}
+.info-two-one-title{
+    width:500px;
+    height: 500px;
+    float: left;
+    
+}
+.info-two-two{
+    background-color: rgb(27, 253, 95);
+    width:200px;
+    height: 200px;
+    float: right;
+}
+.info-two-two-num{
+    color: white;
+    font-size: 70px;
+    margin-top: 50px;
+    text-align: center; 
+}
+.info-p-11{
+    color:rgb(27, 253, 95);
+    font-size: x-large; 
+}
+.info-three{
+    position: absolute;
+    right: 0px;
+    margin-top: 300px;
+    margin-right: 20px; 
+    left: 20px;
+}
+.info-three-one{
+    background-color: rgb(46, 133, 215);
+    width:200px;
+    height: 200px;
+    float: left;
+}
+.info-p-111{
+    color:rgb(46, 133, 215);
+    font-size: x-large;  
+}
+.info-four{
+    position: absolute;
+    margin-top: 550px;
+    margin-left: 20px;
+}
+.info-four-two{
+    background-color: rgb(5, 105, 93);
+    width:200px;
+    height: 200px;
+    float: left;
+}
+.info-p-1111{
+    color:rgb(5, 105, 93);
+    font-size: x-large;  
+}
+@media screen and (max-width:1121px){
+    .info-header-title{
+        width: auto;
+        height: auto;
+        margin-left: 20px;
+    }
+    .info-one{
+        position: absolute;
+        left: 0px;
+        margin-top: 50px;
+        width: auto;
+      
+    }
+    .info-one-one{
+        width: auto;
+        height: auto;
+    }
+    .info-one-two{
+    
+        width:auto;
+        height: auto;
+    }
+
+    .info-one-two-img{
+        margin-left: 10px;
+        width:auto;
+    }
+    .info-img1{
+        width: auto;
+        height: auto;
+    }
+
+    .info-two{
+        position: absolute;
+        left: 0px;
+    }
+    .info-two-one-img{
+        margin-left: 0px;
+        float: left;
+    }
+    .info-two-one{
+        width:auto;
+        height:auto; 
+        float: left;
+      
+    }
+    .info-two-two{
+        width:auto;
+        height:auto;
+        float: right;
+    }
+    .info-three{
+        position: absolute;
+        left: 0px;
+ 
+    }
+    .info-three-one{
+        width:auto;
+        height: auto;
+       
+    }
+    .info-four{
+        margin-left: 0px;
+    }
+    .info-four-two{
+        width:auto;
+        height:auto;
+        float: right;
+    }
+}
+@media screen and (max-width:861px){
+    .info-p-2{
+        font-size:x-small;
+    }
+    .info-p-1,.info-p-11,.info-p-111,.info-p-1111{
+        font-size: medium;
+    }
+    .info-two-one,.info-one-two{
+        max-width:700px;
+        min-height: 300px; 
+    }
+    .info-two-one-img,.info-one-two-img{
+        margin-left:0px;
+        width:170px;
+        
+    }
+    .info-img2,.info-img1{
+        width: 150px;
+        height: 200px; 
+    }
+    .info-img1{
+        float: right;
+        position: absolute;
+        top: 10px;
+    }
+    .info-two-one-title,.info-one-two-title{
+       max-width: 400px;
+        min-height: 500px;
+        
+    }
+    .info-p-2{
+       max-width:300px;
+        height: 500px;
+    }
+    .info-two-two,.info-one-one{
+        max-width: 40px;
+        height: 200px;
+        
+    }
+    .info-two-two,.info-four-two{
+        float:right;
+        position: absolute;
+        right: 0px;
+    }
+}
